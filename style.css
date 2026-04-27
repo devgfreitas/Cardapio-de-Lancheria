@@ -56,10 +56,11 @@ html {
     height: 100vh;
     background-color: rgb(139, 16, 16);
     width: calc(100% - 20%);
+    display: flex;
+    justify-content: center;
 }
 
 .main > h1 {
-    text-align: center;
     font-size: 8rem;
     font-family: 'Creepster', sans-serif;
     color: yellow;
@@ -92,12 +93,113 @@ html {
     width: 80%;
     height: 100%;
     background-color: rgb(155, 0, 0);
+    padding: 40px 20px;
 }
 
 .lanches > h2 {
+    box-shadow: #5300008a -5px 5px,#5300008a  -10px 10px,#5300008a  -15px 15px,#5300008a  -20px 20px;
+    width: 250px;
     font-size: 4rem;
+    margin-bottom: 45px;
+    background-image: linear-gradient(rgb(255, 95, 95), rgb(255, 0, 0));
+    background-size: cover;
+    background-clip: text;
+    color: transparent;
+}
+
+.box-lanches {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+    background-color: aliceblue;
+    width: 450px;
+    height: 500px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 20px;
+    padding: 10px 0;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+.card:hover {
+    transform: translateY(-25px);
 }
 
 .card > img {
-    width: 500px;
+    width: 400px;
+    height: 330px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.card > h3 {
+    font-size: 2.5rem;
+}
+
+.card > p {
+    color: #12d600;
+    font-weight: bold;
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+.card > p > span {
+    color: #ff0000;
+    font-weight: normal;
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+.acompanhamentos {
+    width: 80%;
+    height: 100%;
+    background-color: rgb(155, 0, 0);
+    padding: 40px 20px;
+}
+
+.acompanhamentos > h2 {
+    box-shadow: #5300008a -5px 5px,#5300008a  -10px 10px,#5300008a  -15px 15px,#5300008a  -20px 20px;
+    width: 535px;
+    font-size: 4rem;
+    margin-bottom: 45px;
+    background-image: linear-gradient(rgb(255, 95, 95), rgb(255, 0, 0));
+    background-size: cover;
+    background-clip: text;
+    color: transparent;
+}
+
+.box-acompanhamentos {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.bebidas {
+    width: 80%;
+    height: 100%;
+    background-color: rgb(155, 0, 0);
+    padding: 40px 20px;
+}
+
+.bebidas > h2 {
+    box-shadow: #5300008a -5px 5px,#5300008a  -10px 10px,#5300008a  -15px 15px,#5300008a  -20px 20px;
+    width: 250px;
+    font-size: 4rem;
+    margin-bottom: 45px;
+    background-image: linear-gradient(rgb(255, 95, 95), rgb(255, 0, 0));
+    background-size: cover;
+    background-clip: text;
+    color: transparent;
+}
+
+.box-bebidas {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
 }
