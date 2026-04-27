@@ -33,6 +33,6 @@ Criar uma interface intuitiva para apresentar os produtos da hamburgueria (lanch
 - Versão mobile ainda mais otimizada
 
 ## 📸 Preview
-<img src="preview">
+<img src="preview.png">
 
 Desenvolvido com foco em aprendizado e prática de conceitos fundamentais de desenvolvimento web.
